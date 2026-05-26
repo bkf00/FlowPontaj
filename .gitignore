@@ -1,0 +1,14 @@
+# Generated / local artifacts
+*.tmp
+*.log
+*.bak
+Thumbs.db
+Desktop.ini
+
+# Office temporary files
+~$*.xlsx
+~$*.xlsm
+~$*.docx
+
+# Local exports
+*.csv
